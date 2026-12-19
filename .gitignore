@@ -1,0 +1,14 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+memorygame
+
+# Local runtime data
+scores.txt
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
