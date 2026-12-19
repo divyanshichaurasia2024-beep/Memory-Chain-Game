@@ -1,6 +1,6 @@
 # Memory Chain Game (C)
 
-A fast, portable terminal-based memory chain game written in pure ** C ** to test your memory and learning power.
+A fast, portable terminal-based memory chain game written in pure C to test your memory and learning power.
 
 Pick a category, recall every previously entered word in exact order, and add **one new valid word** on each stage. Every word is validated against its category dictionary, and every stage cleared awards **+10 points** (plus speed and streak bonuses).
 
