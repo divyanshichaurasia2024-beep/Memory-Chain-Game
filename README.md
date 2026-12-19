@@ -32,13 +32,13 @@ Pick a category, recall every previously entered word in exact order, and add **
   - Rank titles: *Novice*, *Learner*, *Sharp Mind*, *Memory Pro*, *Memory Master*.
   - `STATS` menu showing games played, stages cleared, average stages/game, recall accuracy, and loaded word lists.
 - **Wide Compatibility**
-  - Pure ANSI C89 with standard headers only (`<ctype.h>`, `<stdio.h>`, `<stdlib.h>`, `<string.h>`, `<time.h>`). No external libraries, no `<windows.h>`, no ANSI color escape issues — works on older MinGW GCC, modern GCC, Clang, Windows, Linux, and macOS.
+  - Pure C with standard headers only (`<ctype.h>`, `<stdio.h>`, `<stdlib.h>`, `<string.h>`, `<time.h>`). No external libraries, no `<windows.h>`, no ANSI color escape issues — works on older MinGW GCC, modern GCC, Clang, Windows, Linux, and macOS.
 
 ## Project Structure
 
 ```text
 Memory-Chain-Game/
-├── memorygame.c         # Complete game source code (ANSI C89)
+├── memorygame.c         # Complete game source code (C)
 ├── README.md            # Project documentation
 ├── .gitignore           # Ignores compiled binaries and local scores.txt
 └── words/               # Editable single-word category dictionaries
